@@ -7,7 +7,7 @@ On a good system[^2], the build process takes about an hour. Your mileage may va
 
 Run the following command to download all the source code and build install media:
 ```bash
-wget --input-file=sources/wget-list-systemd --continue --directory-prefix=sources && mkosi
+wget --input-file=mkosi.extra/sources/wget-list-systemd --continue --directory-prefix=mkosi.extra/sources && mkosi
 ```
 This is most likely to work on Arch Linux, because the install media is built from Arch packages.
 
