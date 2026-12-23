@@ -2,8 +2,8 @@
 set -e
 . ~/.bashrc
 cd $LFS/sources
-tar -xf binutils-2.46.1.tar.xz
-cd binutils-2.46.1
+tar -xf binutils-2.47.tar.xz
+cd binutils-2.47
 
 mkdir -v build
 cd       build
@@ -20,4 +20,4 @@ make
 make install
 
 cd $LFS/sources
-rm -rf $LFS/sources/binutils-2.46.1
+rm -rf $LFS/sources/binutils-2.47

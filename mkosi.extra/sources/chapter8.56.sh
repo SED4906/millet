@@ -1,21 +1,14 @@
 #!/bin/bash
 set -e
 cd /sources
-tar -xf ninja-1.13.2.tar.gz
-cd ninja-1.13.2
+tar -xf meson-1.12.0.tar.gz
+cd meson-1.12.0
 
-sed -i '/int Guess/a \
-  int   j = 0;\
-  char* jobs = getenv( "NINJAJOBS" );\
-  if ( jobs != NULL ) j = atoi( jobs );\
-  if ( j > 0 ) return j;\
-' src/ninja.cc
+pip3 wheel -w dist --no-cache-dir --no-build-isolation --no-deps $PWD
 
-python3 configure.py --bootstrap --verbose
-
-install -vm755 ninja /usr/bin/
-install -vDm644 misc/bash-completion /usr/share/bash-completion/completions/ninja
-install -vDm644 misc/zsh-completion  /usr/share/zsh/site-functions/_ninja
+pip3 install --no-index --find-links dist meson
+install -vDm644 data/shell-completions/bash/meson /usr/share/bash-completion/completions/meson
+install -vDm644 data/shell-completions/zsh/_meson /usr/share/zsh/site-functions/_meson
 
 cd /sources
-rm -rf ninja-1.13.2
+rm -rf meson-1.12.0

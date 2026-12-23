@@ -1,16 +1,15 @@
 #!/bin/bash
 set -e
 cd /sources
-tar -xf Python-3.14.6.tar.xz
-cd Python-3.14.6
+tar -xf zlib-1.3.2.tar.gz
+cd zlib-1.3.2
 
-./configure --prefix=/usr       \
-            --enable-shared     \
-            --without-ensurepip \
-            --without-static-libpython
+./configure --prefix=/usr
 
 make
 make install
 
+rm -fv /usr/lib/libz.a
+
 cd /sources
-rm -rf Python-3.14.6
+rm -rf zlib-1.3.2

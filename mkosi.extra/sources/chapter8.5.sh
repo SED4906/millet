@@ -1,12 +1,12 @@
 #!/bin/bash
 set -e
 cd /sources
-tar -xf glibc-2.43.tar.xz
-cd glibc-2.43
+tar -xf glibc-2.44.tar.xz
+cd glibc-2.44
 
 patch -Np1 -i ../glibc-fhs-1.patch
 
-patch -Np1 -i ../glibc-2.43-upstream_fixes-1.patch
+patch -Np1 -i ../glibc-2.44-upstream_fixes-1.patch
 
 mkdir -v build
 cd       build
@@ -18,7 +18,7 @@ echo "rootsbindir=/usr/sbin" > configparms
              --disable-nscd                  \
              libc_cv_slibdir=/usr/lib        \
              --enable-stack-protector=strong \
-             --enable-kernel=5.4
+             --enable-kernel=5.10
 
 make
 #if make check; then
@@ -83,7 +83,7 @@ rpc: files
 # End /etc/nsswitch.conf
 EOF
 
-tar -xf ../../tzdata2026b.tar.gz
+tar -xf ../../tzdata2026c.tar.gz
 
 ZONEINFO=/usr/share/zoneinfo
 mkdir -pv $ZONEINFO/{posix,right}
@@ -117,4 +117,4 @@ EOF
 mkdir -pv /etc/ld.so.conf.d
 
 cd /sources
-rm -rf glibc-2.43
+rm -rf glibc-2.44

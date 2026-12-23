@@ -1,13 +1,15 @@
 #!/bin/bash
 set -e
 cd /sources
-tar -xf texinfo-7.3.tar.xz
-cd texinfo-7.3
+tar -xf mpdecimal-4.0.1.tar.gz
+cd mpdecimal-4.0.1
 
-./configure --prefix=/usr
+./configure --prefix=/usr \
+            --disable-static \
+            --docdir=/usr/share/doc/mpdecimal-4.0.1
 
 make
 make install
 
 cd /sources
-rm -rf texinfo-7.3
+rm -rf mpdecimal-4.0.1

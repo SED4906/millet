@@ -17,6 +17,7 @@ set -e
 /sources/chapter8.16.sh
 /sources/chapter8.17.sh
 /sources/chapter8.18.sh
+/sources/chapter8.19a.sh
 /sources/chapter8.19.sh
 /sources/chapter8.20.sh
 /sources/chapter8.21.sh
@@ -27,6 +28,7 @@ set -e
 /sources/chapter8.26.sh
 /sources/chapter8.27.sh
 /sources/chapter8.28.sh
+/sources/chapter8.29a.sh
 /sources/chapter8.29.sh
 /sources/chapter8.30.sh
 /sources/chapter8.31.sh
@@ -46,19 +48,18 @@ set -e
 /sources/chapter8.47.sh
 /sources/chapter8.48.sh
 /sources/chapter8.49.sh
-/sources/chapter8.50.sh
 /sources/chapter8.50a.sh
+/sources/chapter8.50.sh
+/sources/chapter8.51a.sh
 /sources/chapter8.51.sh
 /sources/chapter8.52.sh
 /sources/chapter8.53.sh
 /sources/chapter8.54.sh
 /sources/chapter8.55.sh
 /sources/chapter8.56.sh
-/sources/chapter8.57.sh
 /sources/chapter8.58.sh
 /sources/chapter8.59.sh
 /sources/chapter8.60.sh
-/sources/chapter8.61.sh
 /sources/chapter8.62.sh
 /sources/chapter8.63.sh
 /sources/chapter8.65.sh

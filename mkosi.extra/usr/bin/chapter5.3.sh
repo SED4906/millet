@@ -2,8 +2,8 @@
 set -e
 . ~/.bashrc
 cd $LFS/sources
-tar -xf gcc-16.1.0.tar.xz
-cd gcc-16.1.0
+tar -xf gcc-16.2.0.tar.xz
+cd gcc-16.2.0
 
 tar -xf ../mpfr-4.2.2.tar.xz
 mv -v mpfr-4.2.2 mpfr
@@ -25,7 +25,7 @@ cd       build
 ../configure                  \
     --target=$LFS_TGT         \
     --prefix=$LFS/tools       \
-    --with-glibc-version=2.43 \
+    --with-glibc-version=2.44 \
     --with-sysroot=$LFS       \
     --with-newlib             \
     --without-headers         \
@@ -51,4 +51,4 @@ cat gcc/limitx.h gcc/glimits.h gcc/limity.h > \
   `dirname $($LFS_TGT-gcc -print-libgcc-file-name)`/include/limits.h
 
 cd $LFS/sources
-rm -rf gcc-16.1.0
+rm -rf gcc-16.2.0

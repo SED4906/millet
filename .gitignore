@@ -3,3 +3,5 @@ millet.efi
 millet.raw
 millet.initrd
 millet.vmlinuz
+initrd
+initrd.cpio.zst

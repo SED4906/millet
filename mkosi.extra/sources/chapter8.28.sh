@@ -1,8 +1,8 @@
 #!/bin/bash
 set -e
 cd /sources
-tar -xf shadow-4.19.4.tar.xz
-cd shadow-4.19.4
+tar -xf shadow-4.20.2.tar.xz
+cd shadow-4.20.2
 
 find man -name Makefile.in -exec sed -i 's/getspnam\.3 / /' {} \;
 find man -name Makefile.in -exec sed -i 's/passwd\.5 / /'   {} \;
@@ -33,4 +33,4 @@ useradd -D --gid 999
 sed -i '/MAIL/s/yes/no/' /etc/default/useradd
 
 cd /sources
-rm -rf shadow-4.19.4
+rm -rf shadow-4.20.2

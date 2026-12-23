@@ -18,3 +18,7 @@ echo "7.12"
 /sources/chapter7.12.sh
 echo "7.13"
 /sources/chapter7.13.sh
+echo "7.14"
+/sources/chapter7.14.sh
+echo "7.15"
+/sources/chapter7.15.sh

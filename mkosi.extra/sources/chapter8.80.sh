@@ -1,8 +1,8 @@
 #!/bin/bash
 set -e
 cd /sources
-tar -xf util-linux-2.42.1.tar.xz
-cd util-linux-2.42.1
+tar -xf util-linux-2.42.2.tar.xz
+cd util-linux-2.42.2
 
 ./configure --bindir=/usr/bin     \
             --libdir=/usr/lib     \
@@ -19,10 +19,10 @@ cd util-linux-2.42.1
             --disable-static      \
             --without-python      \
             ADJTIME_PATH=/var/lib/hwclock/adjtime \
-            --docdir=/usr/share/doc/util-linux-2.42.1
+            --docdir=/usr/share/doc/util-linux-2.42.2
 
 make
 make install
 
 cd /sources
-rm -rf util-linux-2.42.1
+rm -rf util-linux-2.42.2

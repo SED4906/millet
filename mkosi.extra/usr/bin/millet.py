@@ -59,7 +59,7 @@ def do_install():
 
 def main():
     print("Welcome to Millet, an Automated Linux From Scratch installer.")
-    print("This installer is based on LFS version r13.0-136-systemd. (Published 2026-06-16)")
+    print("This installer is based on LFS version 13.1-systemd. (Published 2026-09-01)")
     pause()
     version_check()
     pause()

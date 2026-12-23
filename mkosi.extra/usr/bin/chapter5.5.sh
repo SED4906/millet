@@ -2,8 +2,8 @@
 set -e
 . ~/.bashrc
 cd $LFS/sources
-tar -xf glibc-2.43.tar.xz
-cd glibc-2.43
+tar -xf glibc-2.44.tar.xz
+cd glibc-2.44
 
 case $(uname -m) in
     i?86)   ln -sfv ld-linux.so.2 $LFS/lib/ld-lsb.so.3
@@ -15,7 +15,7 @@ esac
 
 patch -Np1 -i ../glibc-fhs-1.patch
 
-patch -Np1 -i ../glibc-2.43-upstream_fixes-1.patch
+patch -Np1 -i ../glibc-2.44-upstream_fixes-1.patch
 
 mkdir -v build
 cd       build
@@ -46,4 +46,4 @@ grep found dummy.log
 rm -v a.out dummy.log
 
 cd $LFS/sources
-rm -rf glibc-2.43
+rm -rf glibc-2.44

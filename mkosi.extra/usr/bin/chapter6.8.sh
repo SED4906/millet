@@ -2,8 +2,8 @@
 set -e
 . ~/.bashrc
 cd $LFS/sources
-tar -xf findutils-4.10.0.tar.xz
-cd findutils-4.10.0
+tar -xf findutils-4.11.0.tar.xz
+cd findutils-4.11.0
 
 ./configure --prefix=/usr                   \
             --localstatedir=/var/lib/locate \
@@ -14,4 +14,4 @@ make
 make DESTDIR=$LFS install
 
 cd $LFS/sources
-rm -rf $LFS/sources/findutils-4.10.0
+rm -rf $LFS/sources/findutils-4.11.0

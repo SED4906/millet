@@ -1,28 +1,16 @@
 #!/bin/bash
 set -e
 cd /sources
-tar -xf util-linux-2.42.1.tar.xz
-cd util-linux-2.42.1
+tar -xf Python-3.14.7.tar.xz
+cd Python-3.14.7
 
-mkdir -pv /var/lib/hwclock
-
-./configure --libdir=/usr/lib     \
-            --runstatedir=/run    \
-            --disable-chfn-chsh   \
-            --disable-login       \
-            --disable-nologin     \
-            --disable-su          \
-            --disable-setpriv     \
-            --disable-runuser     \
-            --disable-pylibmount  \
-            --disable-static      \
-            --disable-liblastlog2 \
-            --without-python      \
-            ADJTIME_PATH=/var/lib/hwclock/adjtime \
-            --docdir=/usr/share/doc/util-linux-2.42.1
+./configure --prefix=/usr       \
+            --enable-shared     \
+            --without-ensurepip \
+            --without-static-libpython
 
 make
 make install
 
 cd /sources
-rm -rf util-linux-2.42.1
+rm -rf Python-3.14.7
